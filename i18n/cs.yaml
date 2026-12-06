@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Přepnout tmavý režim"
 
+- id: "menu.stats.total"
+  translation: "Celkem návštěv"
+
+- id: "menu.stats.today"
+  translation: "Dnes"
+
+- id: "menu.stats.yesterday"
+  translation: "Včera"
+
 - id: "toc.aside.tooltip"
   translation: "Obsah"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02.01.2006"
+
+- id: "post.views.format"
+  translation: "%d zobrazení"
 
 - id: "reading.time.hour"
   translation: "%h h %m min čtení"

@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Donkere modus wisselen"
 
+- id: "menu.stats.total"
+  translation: "Totaal aantal bezoeken"
+
+- id: "menu.stats.today"
+  translation: "Vandaag"
+
+- id: "menu.stats.yesterday"
+  translation: "Gisteren"
+
 - id: "toc.aside.tooltip"
   translation: "Inhoudsopgave"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02-01-2006"
+
+- id: "post.views.format"
+  translation: "%d weergaven"
 
 - id: "reading.time.hour"
   translation: "%h u %m min leestijd"

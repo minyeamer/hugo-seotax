@@ -1,0 +1,11 @@
+{{ with .Site.Params.siteStats.endpoint }}
+<dl class="menu-stats" data-stats-endpoint="{{ . }}" hidden>
+  {{ range $metric := slice "total" "today" "yesterday" }}
+    {{ $label := printf "menu.stats.%s" $metric }}
+    <div>
+      <dt data-i18n-id="{{ $label }}" data-i18n-text>{{ i18n $label }}</dt>
+      <dd data-stats-metric="{{ $metric }}"></dd>
+    </div>
+  {{ end }}
+</dl>
+{{ end }}

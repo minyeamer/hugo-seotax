@@ -1,0 +1,9 @@
+{{- $showViews := and .Site.Params.siteStats.endpoint .IsPage (eq .Section (default "posts" .Site.Params.posts.section)) -}}
+{{- if $showViews }}
+<span class="content-meta-item content-post-views" data-stats-post-path="{{ .RelPermalink }}" hidden>
+  {{- $count := printf `<span data-stats-count></span>` -}}
+  <span data-i18n-id="post.views.format" data-i18n-text='{{ jsonify (dict "%d" "$[data-stats-count]") }}'>
+    {{ replace (i18n "post.views.format" | default "Views %d") "%d" $count | safeHTML }}
+  </span>
+</span>
+{{- end }}

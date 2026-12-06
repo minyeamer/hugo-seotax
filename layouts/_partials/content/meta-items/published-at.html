@@ -1,0 +1,5 @@
+{{- if not .Date.IsZero }}
+<time class="content-meta-item content-published-at" datetime="{{ .Date.Format `2006-01-02T15:04:05Z07:00` }}">
+  {{ .Date.Format "2006. 01. 02. 15:04" }}
+</time>
+{{- end }}

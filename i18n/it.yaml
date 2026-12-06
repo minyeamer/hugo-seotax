@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Attiva o disattiva la modalità scura"
 
+- id: "menu.stats.total"
+  translation: "Visite totali"
+
+- id: "menu.stats.today"
+  translation: "Oggi"
+
+- id: "menu.stats.yesterday"
+  translation: "Ieri"
+
 - id: "toc.aside.tooltip"
   translation: "Indice"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02/01/2006"
+
+- id: "post.views.format"
+  translation: "%d visualizzazioni"
 
 - id: "reading.time.hour"
   translation: "%h h %m min di lettura"

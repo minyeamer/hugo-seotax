@@ -150,6 +150,10 @@ params:
   # GoogleAnalytics:
   #   tagId: "G-XXXXXXXXXX"
 
+  # Optional API endpoint for sidebar visits and post views
+  # siteStats:
+  #   endpoint: "https://api.example.com/stats"
+
   # Search engine verification
   # searchEngine:
   #   google:

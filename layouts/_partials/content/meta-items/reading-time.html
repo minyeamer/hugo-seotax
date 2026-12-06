@@ -1,0 +1,12 @@
+{{- if or (gt .WordCount 0) (gt (len .RawContent) 0) }}
+<span class="content-meta-item content-reading-time" id="reading-time">
+  {{- $textMinutes := div .WordCount 200 -}}
+  {{- $numBlocks := div (len (findRE "```" .RawContent)) 2 -}}
+  {{- $codeMinutes := div $numBlocks 2 -}}
+  {{- $numImages := len (findRE "!\\[.*?\\]\\(.*?\\)" .RawContent) -}}
+  {{- $imageMinutes := div $numImages 6 -}}
+  {{- $totalMinutes := add $textMinutes (add $codeMinutes $imageMinutes) -}}
+  {{- if lt $totalMinutes 1 -}}{{ $totalMinutes = 1 }}{{- end -}}
+  {{ replace (i18n "reading.time.min" | default "%m min read") "%m" $totalMinutes }}
+</span>
+{{- end }}

@@ -285,6 +285,10 @@ params:
   GoogleAnalytics:
     tagId: "G-XXXXXXXXXX"
 
+  # Optional API endpoint for sidebar visits and post views
+  siteStats:
+    endpoint: "https://stats.example.com/stats"
+
   # Search engine verification
   searchEngine:
     google:
@@ -302,6 +306,42 @@ params:
     sameAs:
       - "https://github.com/username"
 ```
+
+### Site Statistics
+
+To show total, today, and yesterday visit counts in the sidebar and view counts
+under individual post titles, set `params.siteStats.endpoint` in `hugo.yaml`.
+Omit this setting to disable the feature.
+
+```yaml
+params:
+  siteStats:
+    endpoint: "https://stats.example.com/stats"
+```
+
+SeoTax sends one GET request per page. On an individual post page, it adds the
+post's relative permalink as the `paths` query parameter, for example
+`GET /stats?paths=%2Fblog%2Fhello%2F`. Return a successful JSON response:
+
+```json
+{
+  "total": 1200,
+  "today": 18,
+  "yesterday": 24,
+  "pageViews": {"/blog/hello/": 42}
+}
+```
+
+Return counts as non-negative JSON integers within JavaScript's safe integer
+range. Use the exact decoded `paths` value as the key in `pageViews`, including
+any language prefix, base path, and trailing slash. Return an empty `pageViews`
+object when `paths` is absent. A count of `0` is displayed, while an omitted
+post key leaves the view count hidden.
+
+Use an endpoint that the browser can call without credentials. If it runs on
+a different origin, configure CORS to allow your site's origin and any local
+preview origin you use. The API can use any data source and hosting platform
+that supports this request and response format.
 
 ### Static Post Lists
 

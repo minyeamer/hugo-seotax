@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Alternar modo escuro"
 
+- id: "menu.stats.total"
+  translation: "Visitas totais"
+
+- id: "menu.stats.today"
+  translation: "Hoje"
+
+- id: "menu.stats.yesterday"
+  translation: "Ontem"
+
 - id: "toc.aside.tooltip"
   translation: "Índice"
 
@@ -127,14 +136,17 @@
 - id: "post.date.format"
   translation: "02/01/2006"
 
+- id: "post.views.format"
+  translation: "%d visualizações"
+
 - id: "reading.time.hour"
   translation: "%h h %m min de leitura"
 
 - id: "reading.time.min"
-  translation: "%m min de lectura"
+  translation: "%m min de leitura"
 
 - id: "reading.time.sec"
-  translation: "%s s de lectura"
+  translation: "%s s de leitura"
 
 - id: "comments.noscript.text"
   translation: "Por favor, ative o JavaScript para ver os comentários."

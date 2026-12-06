@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "החלפת מצב כהה"
 
+- id: "menu.stats.total"
+  translation: "סך הביקורים"
+
+- id: "menu.stats.today"
+  translation: "היום"
+
+- id: "menu.stats.yesterday"
+  translation: "אתמול"
+
 - id: "toc.aside.tooltip"
   translation: "תוכן העניינים"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02.01.2006"
+
+- id: "post.views.format"
+  translation: "%d צפיות"
 
 - id: "reading.time.hour"
   translation: "%h שעות %m דקות קריאה"

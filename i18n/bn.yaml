@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "ডার্ক মোড চালু বা বন্ধ করুন"
 
+- id: "menu.stats.total"
+  translation: "মোট ভিজিট"
+
+- id: "menu.stats.today"
+  translation: "আজ"
+
+- id: "menu.stats.yesterday"
+  translation: "গতকাল"
+
 - id: "toc.aside.tooltip"
   translation: "সূচীপত্র"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02-01-2006"
+
+- id: "post.views.format"
+  translation: "%dটি ভিউ"
 
 - id: "reading.time.hour"
   translation: "%h ঘণ্টা %m মিনিট পাঠ"

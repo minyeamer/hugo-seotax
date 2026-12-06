@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Превключване на тъмния режим"
 
+- id: "menu.stats.total"
+  translation: "Общо посещения"
+
+- id: "menu.stats.today"
+  translation: "Днес"
+
+- id: "menu.stats.yesterday"
+  translation: "Вчера"
+
 - id: "toc.aside.tooltip"
   translation: "Съдържание"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02.01.2006"
+
+- id: "post.views.format"
+  translation: "%d преглеждания"
 
 - id: "reading.time.hour"
   translation: "%h ч. %m мин. четене"

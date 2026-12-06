@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "ダークモードを切り替え"
 
+- id: "menu.stats.total"
+  translation: "総訪問数"
+
+- id: "menu.stats.today"
+  translation: "今日"
+
+- id: "menu.stats.yesterday"
+  translation: "昨日"
+
 - id: "toc.aside.tooltip"
   translation: "目次"
 
@@ -127,14 +136,17 @@
 - id: "post.date.format"
   translation: "2006年01月02日"
 
+- id: "post.views.format"
+  translation: "閲覧数：%d"
+
 - id: "reading.time.hour"
-  translation: "読了約 %h時間 %m分"
+  translation: "読了目安：%h時間%m分"
 
 - id: "reading.time.min"
-  translation: "読了約 %m分"
+  translation: "読了目安：%m分"
 
 - id: "reading.time.sec"
-  translation: "読了約 %s秒"
+  translation: "読了目安：%s秒"
 
 - id: "comments.noscript.text"
   translation: "コメントを表示するにはJavaScriptを有効にしてください。"

@@ -264,6 +264,12 @@ void window.siteI18n.initData().catch(() => {});
 {{- $tocHighlightJS := resources.Get "js/partials/toc-highlight.js" | resources.ExecuteAsTemplate "js/partials/toc-highlight.js" . | resources.Minify | resources.Fingerprint }}
 <script defer src="{{ partial `links/resource-precache` $tocHighlightJS }}" {{ template `integrity` $tocHighlightJS }}></script>
 
+<!-- Site Stats -->
+{{- if .Site.Params.siteStats.endpoint }}
+{{- $siteStatsJS := resources.Get "js/partials/site-stats.js" | resources.Minify | resources.Fingerprint }}
+<script defer src="{{ partial `links/resource-precache` $siteStatsJS }}" {{ template `integrity` $siteStatsJS }}></script>
+{{- end }}
+
 <!-- Reading Time -->
 {{- $readingTimeJS := resources.Get "js/partials/reading-time.js" | resources.ExecuteAsTemplate "js/partials/reading-time.js" . | resources.Minify | resources.Fingerprint }}
 <script defer src="{{ partial `links/resource-precache` $readingTimeJS }}" {{ template `integrity` $readingTimeJS }}></script>

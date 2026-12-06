@@ -10,6 +10,15 @@
 - id: "menu.theme.tooltip"
   translation: "Przełącz tryb ciemny"
 
+- id: "menu.stats.total"
+  translation: "Łączna liczba wizyt"
+
+- id: "menu.stats.today"
+  translation: "Dzisiaj"
+
+- id: "menu.stats.yesterday"
+  translation: "Wczoraj"
+
 - id: "toc.aside.tooltip"
   translation: "Spis treści"
 
@@ -126,6 +135,9 @@
 
 - id: "post.date.format"
   translation: "02.01.2006"
+
+- id: "post.views.format"
+  translation: "Wyświetlenia: %d"
 
 - id: "reading.time.hour"
   translation: "%h godz. %m min czytania"
